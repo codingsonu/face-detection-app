@@ -1,0 +1,52 @@
+
+---
+
+## 🚫 .gitignore
+
+```gitignore
+# Byte‑compiled / optimized Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE / Editor configuration
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Environment files
+.env
+.env.*
+
+# Saved result files (if you want to exclude outputs)
+# outputs/
+# saved_images/
+
+# If you include videos
+*.avi
+*.mp4
+
+# Haarcascade xml (if not part of source or if large)
+# haarcascade_frontalface_default.xml
